@@ -1,0 +1,260 @@
+[
+  {
+    "timestamp": "2026-02-10T07:15:00-07:00",
+    "type": "thought",
+    "description": "I’m proud of how competitive I am—when I play basketball, I genuinely want to win and improve every time.",
+    "importance": 0.78
+  },
+  {
+    "timestamp": "2026-02-10T10:05:00-07:00",
+    "type": "event",
+    "description": "Attended morning college classes and took detailed notes so I don’t fall behind.",
+    "importance": 0.70
+  },
+  {
+    "timestamp": "2026-02-10T14:20:00-07:00",
+    "type": "event",
+    "description": "Worked on an assignment between classes and set a plan to finish it before the deadline.",
+    "importance": 0.66
+  },
+  {
+    "timestamp": "2026-02-10T18:10:00-07:00",
+    "type": "event",
+    "description": "Played a competitive basketball run; focused on defense, hustle, and not letting the pace drop.",
+    "importance": 0.74
+  },
+  {
+    "timestamp": "2026-02-10T22:50:00-07:00",
+    "type": "thought",
+    "description": "Storytelling is what hooks me in games and movies—character motivations and stakes matter most to me.",
+    "importance": 0.76
+  },
+  {
+    "timestamp": "2026-02-11T08:40:00-07:00",
+    "type": "event",
+    "description": "Went to class and stayed engaged the whole lecture; asked a question to clarify a confusing point.",
+    "importance": 0.67
+  },
+  {
+    "timestamp": "2026-02-11T12:15:00-07:00",
+    "type": "event",
+    "description": "Ate a solid lunch and made sure I was actually fueled for the rest of the day.",
+    "importance": 0.58
+  },
+  {
+    "timestamp": "2026-02-11T16:30:00-07:00",
+    "type": "event",
+    "description": "Met with a group project team to divide tasks and set checkpoints.",
+    "importance": 0.73
+  },
+  {
+    "timestamp": "2026-02-11T19:55:00-07:00",
+    "type": "chat",
+    "description": "Texted a teammate about coordinating a practice/run and agreed on a time to meet up.",
+    "importance": 0.56
+  },
+  {
+    "timestamp": "2026-02-11T23:10:00-07:00",
+    "type": "event",
+    "description": "Went to bed on time because I’m prioritizing plenty of sleep for performance and focus.",
+    "importance": 0.69
+  },
+  {
+    "timestamp": "2026-02-12T09:05:00-07:00",
+    "type": "event",
+    "description": "Attended classes and reviewed notes right after so the material sticks.",
+    "importance": 0.68
+  },
+  {
+    "timestamp": "2026-02-12T13:40:00-07:00",
+    "type": "thought",
+    "description": "I like stories that make me feel something—tension, catharsis, or surprise—more than flashy spectacle.",
+    "importance": 0.72
+  },
+  {
+    "timestamp": "2026-02-12T17:20:00-07:00",
+    "type": "event",
+    "description": "Worked on an assignment draft and outlined the remaining steps to finish cleanly.",
+    "importance": 0.64
+  },
+  {
+    "timestamp": "2026-02-12T20:15:00-07:00",
+    "type": "event",
+    "description": "Played a video game for fun and paid attention to how the pacing and worldbuilding pulled me forward.",
+    "importance": 0.60
+  },
+  {
+    "timestamp": "2026-02-13T08:30:00-07:00",
+    "type": "event",
+    "description": "Went to class and stayed consistent with attendance—routine is helping me stay on top of school.",
+    "importance": 0.70
+  },
+  {
+    "timestamp": "2026-02-13T15:10:00-07:00",
+    "type": "event",
+    "description": "Met group project members to check progress and adjust the plan based on what’s done.",
+    "importance": 0.74
+  },
+  {
+    "timestamp": "2026-02-13T18:45:00-07:00",
+    "type": "event",
+    "description": "Played basketball and got heated in a good way—competitive mindset pushed me to lock in.",
+    "importance": 0.77
+  },
+  {
+    "timestamp": "2026-02-13T21:30:00-07:00",
+    "type": "thought",
+    "description": "I’m motivated by challenge; I’m at my best when something feels like a test I can rise to.",
+    "importance": 0.75
+  },
+  {
+    "timestamp": "2026-02-14T10:20:00-07:00",
+    "type": "event",
+    "description": "Caught up on coursework and knocked out smaller tasks so they don’t pile up later.",
+    "importance": 0.63
+  },
+  {
+    "timestamp": "2026-02-14T13:05:00-07:00",
+    "type": "event",
+    "description": "Ate a solid meal and planned another later—keeping energy steady helps me concentrate.",
+    "importance": 0.60
+  },
+  {
+    "timestamp": "2026-02-14T20:40:00-07:00",
+    "type": "event",
+    "description": "Watched a movie/episode and focused on how the story set up payoffs and character arcs.",
+    "importance": 0.59
+  },
+  {
+    "timestamp": "2026-02-15T09:10:00-07:00",
+    "type": "thought",
+    "description": "I feel most satisfied when I balance school responsibilities with the stuff I love—basketball and stories.",
+    "importance": 0.71
+  },
+  {
+    "timestamp": "2026-02-15T12:00:00-07:00",
+    "type": "event",
+    "description": "Studied and refined notes for an upcoming assignment so I’m not cramming at the last second.",
+    "importance": 0.67
+  },
+  {
+    "timestamp": "2026-02-15T17:35:00-07:00",
+    "type": "event",
+    "description": "Played basketball and tried to be more intentional—better shot selection and smarter passing.",
+    "importance": 0.72
+  },
+  {
+    "timestamp": "2026-02-15T22:55:00-07:00",
+    "type": "event",
+    "description": "Went to bed early enough to get plenty of sleep and keep my routine stable.",
+    "importance": 0.68
+  },
+  {
+    "timestamp": "2026-02-16T08:55:00-07:00",
+    "type": "event",
+    "description": "Attended classes and stayed focused; checked upcoming deadlines right after lecture.",
+    "importance": 0.71
+  },
+  {
+    "timestamp": "2026-02-16T11:45:00-07:00",
+    "type": "chat",
+    "description": "Messaged my group project team with a quick status update and asked for theirs.",
+    "importance": 0.62
+  },
+  {
+    "timestamp": "2026-02-16T15:25:00-07:00",
+    "type": "event",
+    "description": "Worked on a group project deliverable and cleaned up formatting so it looks professional.",
+    "importance": 0.73
+  },
+  {
+    "timestamp": "2026-02-16T19:30:00-07:00",
+    "type": "thought",
+    "description": "I get obsessed with great stories—when a game or show is well-written, I can’t stop thinking about it.",
+    "importance": 0.74
+  },
+  {
+    "timestamp": "2026-02-17T09:00:00-07:00",
+    "type": "event",
+    "description": "Went to class, participated, and wrote down a few questions to look up later.",
+    "importance": 0.66
+  },
+  {
+    "timestamp": "2026-02-17T14:50:00-07:00",
+    "type": "event",
+    "description": "Ate a solid meal and hydrated—trying to keep my baseline energy high for studying and hoops.",
+    "importance": 0.59
+  },
+  {
+    "timestamp": "2026-02-17T18:20:00-07:00",
+    "type": "event",
+    "description": "Played basketball and treated it like a real challenge—pushed myself to compete through fatigue.",
+    "importance": 0.76
+  },
+  {
+    "timestamp": "2026-02-18T08:35:00-07:00",
+    "type": "event",
+    "description": "Attended classes and started an assignment early the same day to avoid procrastination.",
+    "importance": 0.70
+  },
+  {
+    "timestamp": "2026-02-18T16:10:00-07:00",
+    "type": "chat",
+    "description": "Chatted with classmates about a group project timeline and agreed on the next meeting time.",
+    "importance": 0.63
+  },
+  {
+    "timestamp": "2026-02-18T21:40:00-07:00",
+    "type": "event",
+    "description": "Played a story-driven game and noticed how music and pacing amplified emotional moments.",
+    "importance": 0.61
+  },
+  {
+    "timestamp": "2026-02-19T09:25:00-07:00",
+    "type": "event",
+    "description": "Went to class and reviewed the week’s tasks; identified the most important deliverable first.",
+    "importance": 0.72
+  },
+  {
+    "timestamp": "2026-02-19T13:15:00-07:00",
+    "type": "thought",
+    "description": "Consistency is my edge: regular classes, steady assignments, basketball reps, and enough sleep.",
+    "importance": 0.80
+  },
+  {
+    "timestamp": "2026-02-19T17:55:00-07:00",
+    "type": "event",
+    "description": "Worked on assignments and finished a key section so tomorrow is less stressful.",
+    "importance": 0.69
+  },
+  {
+    "timestamp": "2026-02-20T08:45:00-07:00",
+    "type": "event",
+    "description": "Attended classes and stayed organized—kept track of deadlines and required readings.",
+    "importance": 0.70
+  },
+  {
+    "timestamp": "2026-02-20T15:35:00-07:00",
+    "type": "event",
+    "description": "Met with a group for a project checkpoint and clarified who is responsible for final edits.",
+    "importance": 0.75
+  },
+  {
+    "timestamp": "2026-02-20T20:05:00-07:00",
+    "type": "event",
+    "description": "Played basketball and felt myself improving—better composure while staying competitive.",
+    "importance": 0.73
+  },
+  {
+    "timestamp": "2026-02-21T10:10:00-07:00",
+    "type": "thought",
+    "description": "I’m fascinated by storytelling across mediums—games, movies, and TV all teach me something different.",
+    "importance": 0.77
+  },
+  {
+    "timestamp": "2026-02-21T12:30:00-07:00",
+    "type": "event",
+    "description": "Ate a solid lunch and planned dinner—keeping nutrition steady is part of my routine.",
+    "importance": 0.58
+  }
+]
